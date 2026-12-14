@@ -7,10 +7,10 @@
 <meta name="description" content="Follow Mohamed Osama's journey from zero to his first 1,000,000 EGP — learning, experimenting, freelancing and building a first business.">
 <title>Mohamed Osama | Zero to Million</title>
 <style>
-:root{--bg:#101a2a;--panel:#172438;--panel2:#1c2b40;--gold:#c6aa75;--text:#f5f2eb;--muted:#b6c0ce;--line:rgba(255,255,255,.09)}
+:root{--bg:#101a2a;--panel:#1b2b42;--panel2:#1c2b40;--gold:#e3bd72;--text:#fffdf7;--muted:#d5deea;--line:rgba(255,255,255,.09)}
 *{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% -10%,#263953 0,transparent 48%),var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
 .wrap{width:min(760px,100%);margin:auto;padding:48px 22px 36px}
-.hero{text-align:center;padding:10px 0 28px}.avatar{width:124px;height:124px;object-fit:cover;border-radius:50%;border:3px solid var(--gold);box-shadow:0 8px 32px #0006;background:#263953}
+.hero{text-align:center;padding:10px 0 28px}.avatar{width:144px;height:144px;object-fit:cover;border-radius:50%;border:3px solid var(--gold);box-shadow:0 8px 32px #0006;background:#263953}
 h1{font-size:clamp(27px,5vw,38px);line-height:1.2;margin:18px 0 6px;letter-spacing:-.6px}
 .tag{color:var(--gold);font-weight:600;margin:0 0 14px}.intro{max-width:590px;margin:0 auto;color:var(--muted)}
 .goal{display:inline-block;margin-top:20px;padding:8px 14px;border:1px solid #c6aa7560;border-radius:999px;color:var(--gold);font-size:13px;letter-spacing:.3px}
@@ -21,7 +21,7 @@ a.link:hover{transform:translateY(-2px);border-color:#c6aa7590}.link span:last-c
 .handle{color:var(--muted);font-size:14px}.handle b{color:var(--text);font-weight:600}
 .contact{display:block;text-align:center;margin-top:24px;padding:15px;border-radius:14px;background:var(--gold);color:#17202d;text-decoration:none;font-weight:750}
 footer{text-align:center;color:#8793a3;font-size:12px;margin-top:30px}
-@media(max-width:480px){.wrap{padding:34px 16px 28px}.links{grid-template-columns:1fr}.avatar{width:112px;height:112px}}
+@media(max-width:480px){.wrap{padding:34px 16px 28px}.links{grid-template-columns:1fr}.avatar{width:132px;height:132px}}
 </style>
 </head>
 <body>
@@ -66,7 +66,7 @@ footer{text-align:center;color:#8793a3;font-size:12px;margin-top:30px}
 <footer>Built around the journey. Learning · Experimenting · Growing.</footer>
 </main>
 <script>
-fetch('assets/profile.jpg.b64').then(r=>{if(!r.ok)throw new Error('Photo unavailable');return r.text()}).then(b64=>{
+fetch('assets/profile.jpg.b64?v=2').then(r=>{if(!r.ok)throw new Error('Photo unavailable');return r.text()}).then(b64=>{
  document.getElementById('profile-photo').src='data:image/jpeg;base64,'+b64.trim();
 }).catch(()=>{});
 </script>
