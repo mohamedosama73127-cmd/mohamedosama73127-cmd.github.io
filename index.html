@@ -1,58 +1,74 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#101a2a">
-<meta name="description" content="Mohamed Osama — documenting the journey from zero to the first 1,000,000 EGP. Learning, experimenting, building skills and creating a business.">
+<meta name="description" content="Follow Mohamed Osama's journey from zero to his first 1,000,000 EGP — learning, experimenting, freelancing and building a first business.">
 <title>Mohamed Osama | Zero to Million</title>
 <style>
-:root{--bg:#101a2a;--panel:#172438;--gold:#c6aa75;--text:#f5f2eb;--muted:#b7c0cc}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 80% 0%,#24334a 0,transparent 34%),var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,Arial,sans-serif;line-height:1.65}
-a{color:inherit;text-decoration:none}.wrap{width:min(1080px,calc(100% - 40px));margin:auto}
-nav{display:flex;justify-content:space-between;align-items:center;padding:25px 0;border-bottom:1px solid #ffffff18}.brand{font-weight:800;letter-spacing:.04em}.brand span{color:var(--gold)}.navlink{color:var(--muted);font-size:.94rem}
-.hero{padding:92px 0 75px;max-width:820px}.eyebrow{color:var(--gold);font-size:.82rem;font-weight:800;letter-spacing:.2em;text-transform:uppercase}
-h1{font-size:clamp(2.8rem,8vw,5.8rem);line-height:1.02;letter-spacing:-.055em;margin:18px 0 24px}.gold{color:var(--gold)}.lead{font-size:clamp(1.05rem,2.4vw,1.28rem);color:var(--muted);max-width:680px}
-.actions{display:flex;flex-wrap:wrap;gap:13px;margin-top:30px}.btn{padding:12px 20px;border-radius:8px;font-weight:750;border:1px solid #ffffff30}.primary{background:var(--gold);color:#101a2a;border-color:var(--gold)}
-section{padding:54px 0;border-top:1px solid #ffffff18}h2{font-size:1.8rem;margin:0 0 14px}.copy{color:var(--muted);max-width:760px}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:25px}.card{background:var(--panel);border:1px solid #ffffff12;border-radius:14px;padding:22px}.card h3{margin:0 0 8px;color:var(--gold)}.card p{margin:0;color:var(--muted);font-size:.95rem}
-.socials{display:flex;flex-wrap:wrap;gap:11px;margin-top:20px}.socials a{padding:9px 14px;border:1px solid #ffffff25;border-radius:8px;color:var(--muted)}.socials a:hover,.btn:hover{border-color:var(--gold);color:var(--gold)}
-footer{padding:30px 0 45px;color:var(--muted);font-size:.9rem;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-@media(max-width:700px){.hero{padding:65px 0 55px}.cards{grid-template-columns:1fr}nav{padding:18px 0}}
+:root{--bg:#101a2a;--panel:#172438;--panel2:#1c2b40;--gold:#c6aa75;--text:#f5f2eb;--muted:#b6c0ce;--line:rgba(255,255,255,.09)}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% -10%,#263953 0,transparent 48%),var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+.wrap{width:min(760px,100%);margin:auto;padding:48px 22px 36px}
+.hero{text-align:center;padding:10px 0 28px}.avatar{width:124px;height:124px;object-fit:cover;border-radius:50%;border:3px solid var(--gold);box-shadow:0 8px 32px #0006;background:#263953}
+h1{font-size:clamp(27px,5vw,38px);line-height:1.2;margin:18px 0 6px;letter-spacing:-.6px}
+.tag{color:var(--gold);font-weight:600;margin:0 0 14px}.intro{max-width:590px;margin:0 auto;color:var(--muted)}
+.goal{display:inline-block;margin-top:20px;padding:8px 14px;border:1px solid #c6aa7560;border-radius:999px;color:var(--gold);font-size:13px;letter-spacing:.3px}
+.section{margin-top:28px}.section h2{font-size:13px;text-transform:uppercase;letter-spacing:1.8px;color:var(--gold);margin:0 0 12px}
+.links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+a.link,.handle{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:linear-gradient(135deg,var(--panel),var(--panel2));color:var(--text);text-decoration:none;transition:transform .18s,border-color .18s}
+a.link:hover{transform:translateY(-2px);border-color:#c6aa7590}.link span:last-child{color:var(--gold);font-size:18px}
+.handle{color:var(--muted);font-size:14px}.handle b{color:var(--text);font-weight:600}
+.contact{display:block;text-align:center;margin-top:24px;padding:15px;border-radius:14px;background:var(--gold);color:#17202d;text-decoration:none;font-weight:750}
+footer{text-align:center;color:#8793a3;font-size:12px;margin-top:30px}
+@media(max-width:480px){.wrap{padding:34px 16px 28px}.links{grid-template-columns:1fr}.avatar{width:112px;height:112px}}
 </style>
 </head>
 <body>
-<div class="wrap">
-<nav><a class="brand" href="#">MOHAMED OSAMA <span>· ZERO TO MILLION</span></a><a class="navlink" href="#connect">Connect ↗</a></nav>
-<main>
-<div class="hero">
-<div class="eyebrow">The journey starts here</div>
-<h1>From zero<br>to <span class="gold">1,000,000 EGP.</span></h1>
-<p class="lead">I'm Mohamed Osama. I'm documenting the real journey of learning, experimenting, building valuable skills, earning my first income, and eventually creating my own business.</p>
-<div class="actions"><a class="btn primary" href="#journey">Follow the journey</a><a class="btn" href="mailto:mohamedosama73127@gmail.com">Get in touch</a></div>
+<main class="wrap">
+<header class="hero">
+<img class="avatar" id="profile-photo" src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" alt="Mohamed Osama portrait">
+<h1>Mohamed Osama</h1>
+<p class="tag">Content Creator · Aspiring Entrepreneur</p>
+<p class="intro">Documenting my journey from zero to my first 1,000,000 EGP — learning new skills, exploring freelancing, sharing real results, and building my first business.</p>
+<div class="goal">FROM ZERO TO 1,000,000 EGP 🚀</div>
+</header>
+<section class="section">
+<h2>Follow the journey</h2>
+<div class="links">
+<a class="link" href="https://youtube.com/@mohamedosama.308" target="_blank" rel="noopener"><span>YouTube</span><span>↗</span></a>
+<a class="link" href="https://www.tiktok.com/@mohamedosama.official" target="_blank" rel="noopener"><span>TikTok</span><span>↗</span></a>
+<a class="link" href="https://www.instagram.com/mohamedosama_official" target="_blank" rel="noopener"><span>Instagram</span><span>↗</span></a>
+<a class="link" href="https://www.facebook.com/share/1KNWX6Phgx/" target="_blank" rel="noopener"><span>Facebook</span><span>↗</span></a>
+<a class="link" href="https://linkedin.com/in/mohamed-osama-216367456" target="_blank" rel="noopener"><span>LinkedIn</span><span>↗</span></a>
+<a class="link" href="https://x.com/MohamedOsama308" target="_blank" rel="noopener"><span>X</span><span>↗</span></a>
+<a class="link" href="https://www.threads.com/@mohamedosama_official" target="_blank" rel="noopener"><span>Threads</span><span>↗</span></a>
+<a class="link" href="https://www.snapchat.com/add/mohamedosama.39" target="_blank" rel="noopener"><span>Snapchat</span><span>↗</span></a>
+<a class="link" href="https://t.me/MohamedOsamaZTM" target="_blank" rel="noopener"><span>Telegram</span><span>↗</span></a>
+<a class="link" href="https://pin.it/4x6lOzphZ" target="_blank" rel="noopener"><span>Pinterest</span><span>↗</span></a>
+<a class="link" href="https://www.reddit.com/u/Strict_Blood_8551/s/LDtZ9hhet5" target="_blank" rel="noopener"><span>Reddit</span><span>↗</span></a>
+<a class="link" href="https://substack.com/@mohamedosama984772" target="_blank" rel="noopener"><span>Substack</span><span>↗</span></a>
+<a class="link" href="https://mohamedosama73127.medium.com" target="_blank" rel="noopener"><span>Medium</span><span>↗</span></a>
+<a class="link" href="https://www.quora.com/profile/Mohamed-Osama-1495" target="_blank" rel="noopener"><span>Quora</span><span>↗</span></a>
+<a class="link" href="https://www.tumblr.com/mohamedosamas-world" target="_blank" rel="noopener"><span>Tumblr</span><span>↗</span></a>
 </div>
-<section id="journey"><h2>Not a success story. <span class="gold">The beginning of one.</span></h2>
-<p class="copy">No shortcuts and no pretending to have it all figured out. Just consistent learning, practical experiments, honest lessons, failures, progress, and the numbers along the way.</p>
-<div class="cards">
-<article class="card"><h3>01 · Learn</h3><p>Developing skills, improving English, and learning how business and content creation work.</p></article>
-<article class="card"><h3>02 · Build</h3><p>Turning knowledge into practical projects, a portfolio, freelance opportunities, and real value.</p></article>
-<article class="card"><h3>03 · Document</h3><p>Sharing the process, experiments, lessons, milestones, and setbacks transparently.</p></article>
-</div></section>
-<section id="connect"><h2>Follow along</h2><p class="copy">Join me on the platforms where I share the journey and what I'm learning.</p>
-<div class="socials">
-<a href="https://www.youtube.com/@mohamedosama.308" target="_blank" rel="noopener">YouTube</a>
-<a href="https://www.tiktok.com/@mohamedosama.official" target="_blank" rel="noopener">TikTok</a>
-<a href="https://www.instagram.com/mohamedosama_official" target="_blank" rel="noopener">Instagram</a>
-<a href="https://www.facebook.com/share/1KNWX6Phgx/" target="_blank" rel="noopener">Facebook</a>
-<a href="https://www.linkedin.com/in/mohamed-osama-216367456" target="_blank" rel="noopener">LinkedIn</a>
-<a href="https://x.com/MohamedOsama308" target="_blank" rel="noopener">X</a>
-<a href="https://www.threads.com/@mohamedosama_official" target="_blank" rel="noopener">Threads</a>
-<a href="https://t.me/MohamedOsamaZTM" target="_blank" rel="noopener">Telegram</a>
-<a href="https://mohamedosama73127.medium.com" target="_blank" rel="noopener">Medium</a>
-<a href="https://substack.com/@mohamedosama984772" target="_blank" rel="noopener">Substack</a>
-</div>
-<p class="copy" style="margin-top:24px">Business & collaborations: <a class="gold" href="mailto:mohamedosama73127@gmail.com">mohamedosama73127@gmail.com</a></p>
 </section>
-</main>
-<footer><span>© <span id="year">2026</span> Mohamed Osama</span><span>Learning in public · Building step by step</span></footer>
+<section class="section">
+<h2>More communities</h2>
+<div class="links">
+<div class="handle"><b>Patreon</b><span>Mohamed Osama</span></div>
+<div class="handle"><b>Twitch</b><span>mohamedosama308</span></div>
+<div class="handle"><b>Bilibili UID</b><span>3747597864930011</span></div>
+<div class="handle"><b>Rumble</b><span>mohamedosamaZTP</span></div>
 </div>
-</body></html>
+</section>
+<a class="contact" href="mailto:mohamedosama73127@gmail.com">Business &amp; Collaboration Inquiries · Email Me</a>
+<footer>Built around the journey. Learning · Experimenting · Growing.</footer>
+</main>
+<script>
+fetch('assets/profile.jpg.b64').then(r=>{if(!r.ok)throw new Error('Photo unavailable');return r.text()}).then(b64=>{
+ document.getElementById('profile-photo').src='data:image/jpeg;base64,'+b64.trim();
+}).catch(()=>{});
+</script>
+</body>
+</html>
